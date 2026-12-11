@@ -117,6 +117,7 @@ export default function HomeExperience() {
         className={`doomsday-story${reduceMotion ? ' is-reduced' : ''}`}
         aria-label="Esperanza and Aashayein"
       >
+      <h1 className="sr-only">Esperanza &amp; Aashayein 2026–27, the PRMIT&amp;R technology and cultural festival in Badnera-Amravati</h1>
       <div className={`doomsday-stage${reduceMotion ? ' is-reduced' : ''}`}>
         <motion.div
           className="doomsday-backdrop"

@@ -1,8 +1,14 @@
 import Image from 'next/image';
 import { galleryImages } from '../data/site';
 import { Reveal } from '../_components/PageMotion';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'Gallery', description: 'Photo gallery from Esperanza & Aashayein.' };
+export const metadata = createPageMetadata({
+  title: 'Festival Gallery',
+  description:
+    'See performances, celebrations and campus moments from Esperanza & Aashayein, PRMIT&R’s festival in Badnera-Amravati.',
+  path: '/gallery/'
+});
 
 export default function GalleryPage() {
   return (
@@ -21,7 +27,7 @@ export default function GalleryPage() {
             delay={index % 6 * 0.04}
             hover={{ y: -4 }}
           >
-            <Image src={src} alt={`Esperanza & Aashayein fest moment ${index + 1}`} width={900} height={650} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" loading={index === 0 ? 'eager' : 'lazy'} />
+            <Image src={src} alt={`Esperanza & Aashayein 2026–27 festival gallery photo ${index + 1}`} width={900} height={650} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" loading={index === 0 ? 'eager' : 'lazy'} />
           </Reveal>
         ))}
       </div>

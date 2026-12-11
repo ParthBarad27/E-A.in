@@ -1,4 +1,11 @@
-export const metadata = { title: 'Terms & Conditions' };
+import { createPageMetadata } from '../data/seo';
+
+export const metadata = createPageMetadata({
+  title: 'Terms & Conditions',
+  description:
+    'Review the terms for using this informational website and confirm festival details with the Esperanza & Aashayein organizers.',
+  path: '/terms/'
+});
 
 export default function TermsPage() {
   return (

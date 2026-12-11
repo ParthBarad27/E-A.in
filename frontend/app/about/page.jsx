@@ -1,8 +1,14 @@
 import Link from 'next/link';
 import { ArrowRight, Mail, MapPin, Sparkles } from 'lucide-react';
 import { Reveal } from '../_components/PageMotion';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'About', description: 'About Esperanza & Aashayein and PRMIT&R.' };
+export const metadata = createPageMetadata({
+  title: 'About the Festival',
+  description:
+    'Learn about Esperanza, the national-level tech fest, and Aashayein, the cultural festival organized by Vidarbha Youth Welfare Society at PRMIT&R.',
+  path: '/about/'
+});
 
 export default function AboutPage() {
   return (

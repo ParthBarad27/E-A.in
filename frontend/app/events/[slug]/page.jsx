@@ -4,6 +4,8 @@ import { CalendarDays, Clock3, MapPin, Trophy } from 'lucide-react';
 import Image from 'next/image';
 import events from '../../data/events.json';
 import { Reveal } from '../../_components/PageMotion';
+import { JsonLd } from '../../_components/JsonLd';
+import { createPageMetadata, SITE_URL } from '../../data/seo';
 
 export function generateStaticParams() {
   return events.map(({ slug }) => ({ slug }));
@@ -13,8 +15,20 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const event = events.find((item) => item.slug === slug);
   return event
-    ? { title: event.name, description: event.shortDescription || event.description }
-    : { title: 'Event not found' };
+    ? createPageMetadata({
+      title: event.name,
+      description: event.status === 'coming-soon'
+        ? `Updates for ${event.name} at Esperanza & Aashayein 2026–27, PRMIT&R’s festival in Badnera-Amravati.`
+        : `${event.shortDescription || event.description} Part of Esperanza & Aashayein 2026–27 at PRMIT&R, Badnera-Amravati.`,
+      path: `/events/${event.slug}/`,
+      image: event.poster || event.cardPoster,
+      imageAlt: `${event.name} event poster`
+    })
+    : createPageMetadata({
+      title: 'Event not found',
+      description: 'The requested Esperanza & Aashayein event could not be found.',
+      path: '/events/'
+    });
 }
 
 export default async function EventDetailPage({ params }) {
@@ -43,9 +57,49 @@ export default async function EventDetailPage({ params }) {
     : teamFee === 0 && (individualFee > 0 || event.teamSize?.isIndividual)
       ? 'Not applicable'
       : formatFee(teamFee);
+  const eventStructuredData = [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Events', item: `${SITE_URL}/events/` },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: event.name,
+          item: `${SITE_URL}/events/${event.slug}/`
+        }
+      ]
+    },
+    ...(event.status === 'confirmed' && event.date && event.venue
+      ? [{
+        '@type': 'Event',
+        name: event.name,
+        description: event.description,
+        image: event.poster || event.cardPoster,
+        url: `${SITE_URL}/events/${event.slug}/`,
+        startDate: event.date,
+        eventStatus: 'https://schema.org/EventScheduled',
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        location: {
+          '@type': 'Place',
+          name: event.venue,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: 'Badnera-Amravati',
+            addressRegion: 'Maharashtra',
+            postalCode: '444701',
+            addressCountry: 'IN'
+          }
+        },
+        organizer: { '@id': `${SITE_URL}/#organizer` }
+      }]
+      : [])
+  ];
 
   return (
     <div className="events-theme event-detail-page">
+      <JsonLd data={{ '@context': 'https://schema.org', '@graph': eventStructuredData }} />
       <Reveal as="section" className={`detail-hero category-${event.category}`}>
         <div className="container">
           <p className="eyebrow"><Link href="/events">All events</Link> / {event.category}</p>

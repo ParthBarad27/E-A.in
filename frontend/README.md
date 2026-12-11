@@ -20,6 +20,9 @@ Deploy the contents of `frontend/out/` to a static hosting service, such as GitH
 - Schedule, sponsor, and gallery details are in `app/data/site.js`.
 - Content images are delivered from Cloudinary with responsive widths and automatic format/quality transformations. Smaller home-hero renditions use Cloudinary's eco quality profile; larger renditions retain the default quality profile. The loading-screen artwork and site icons remain local.
 - Original public media copies are retained under `assets/public-backup/` and are excluded from the static export; the unused 3D model is also archived under `assets/`.
+- Page metadata, canonical URLs, social previews, and structured data are generated from the App Router pages. `app/sitemap.js` and `app/robots.js` produce the public sitemap and crawler rules in the static export. Rebuild and redeploy after changing routes or event slugs.
+- Vercel Preview builds use the `VERCEL_ENV` build variable to emit `noindex` metadata; production builds remain indexable.
+- Submit `https://esperanza-aashayein.in/sitemap.xml` in Google Search Console after deployment. The `www` to apex domain redirect is managed in Vercel and must remain aligned with the canonical domain configured in metadata.
 
 Update these files and rebuild the site to publish content changes. User input is limited to local event search and filtering; it is not sent or persisted.
 

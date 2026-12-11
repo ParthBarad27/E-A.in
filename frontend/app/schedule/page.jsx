@@ -1,6 +1,12 @@
 import ScheduleTimeline from '../_components/ScheduleTimeline';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'Schedule', description: 'The Esperanza & Aashayein 2026–27 schedule, December 17–24, 2026.' };
+export const metadata = createPageMetadata({
+  title: 'Festival Schedule',
+  description:
+    'View the Esperanza & Aashayein 2026–27 festival week schedule, with activities from December 17 to 24 at PRMIT&R, Badnera-Amravati.',
+  path: '/schedule/'
+});
 
 export default function SchedulePage() {
   return (

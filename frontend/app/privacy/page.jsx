@@ -1,4 +1,11 @@
-export const metadata = { title: 'Privacy Policy' };
+import { createPageMetadata } from '../data/seo';
+
+export const metadata = createPageMetadata({
+  title: 'Privacy Policy',
+  description:
+    'Read how the Esperanza & Aashayein static information website handles privacy, hosting data and external links.',
+  path: '/privacy/'
+});
 
 export default function PrivacyPage() {
   return (

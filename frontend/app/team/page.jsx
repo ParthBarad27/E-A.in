@@ -1,7 +1,13 @@
 import Image from 'next/image';
 import { Reveal } from '../_components/PageMotion';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'Team', description: 'Meet the student and faculty coordinators for Esperanza & Aashayein 2026–27.' };
+export const metadata = createPageMetadata({
+  title: 'Festival Team',
+  description:
+    'Meet the student tech team and faculty coordinators supporting Esperanza & Aashayein 2026–27 at PRMIT&R, Badnera-Amravati.',
+  path: '/team/'
+});
 
 const heroColors = ['#E3B341', '#5B8CFF', '#7FD6FF', '#4CC38A', '#E5484D', '#9B7BFF'];
 const teamCardArt = [2, 3, 1, 4, 5, 6, 7, 8, 9, 10];
@@ -276,6 +282,7 @@ function TeamSection({ id, title, description, people, showAcademicDetails = fal
 export default function TeamPage() {
   return (
     <section className="page-section container team-theme">
+      <h1 className="sr-only">Esperanza &amp; Aashayein 2026–27 organizing team</h1>
       <TeamSection
         id="tech-team"
         title="Tech Team"

@@ -1,8 +1,14 @@
 import EventBrowser from '../_components/EventBrowser';
 import { Reveal } from '../_components/PageMotion';
 import events from '../data/events.json';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'Events', description: 'Explore the events at Esperanza & Aashayein 2026–27.' };
+export const metadata = createPageMetadata({
+  title: 'Events',
+  description:
+    'Browse technical, cultural, gaming, sports and creative events at Esperanza & Aashayein 2026–27, PRMIT&R, Badnera-Amravati.',
+  path: '/events/'
+});
 
 export default function EventsPage() {
   return (

@@ -34,7 +34,7 @@ export default function EventBrowser() {
               <Image
                 className="event-card-poster"
                 src={event.cardPoster}
-                alt=""
+                alt={`${event.name} event poster`}
                 width={1254}
                 height={1254}
                 sizes="(max-width: 760px) 244px, 237px"

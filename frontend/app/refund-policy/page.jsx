@@ -1,4 +1,11 @@
-export const metadata = { title: 'Refund Policy' };
+import { createPageMetadata } from '../data/seo';
+
+export const metadata = createPageMetadata({
+  title: 'Refund Policy',
+  description:
+    'Information about refunds for Esperanza & Aashayein. This website does not collect registrations or payments.',
+  path: '/refund-policy/'
+});
 
 export default function RefundPolicyPage() {
   return (

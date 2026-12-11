@@ -1,6 +1,12 @@
 import { Reveal } from '../_components/PageMotion';
+import { createPageMetadata } from '../data/seo';
 
-export const metadata = { title: 'Sponsors & Partners', description: 'Sponsor announcements are coming soon.' };
+export const metadata = createPageMetadata({
+  title: 'Sponsors & Partners',
+  description:
+    'See sponsor and partner updates for Esperanza & Aashayein 2026–27, the PRMIT&R festival in Badnera-Amravati.',
+  path: '/sponsors/'
+});
 
 export default function SponsorsPage() {
   return (
