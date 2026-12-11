@@ -1,0 +1,17 @@
+{
+	"name": "Esperanza & Aashayein 2026–27",
+	"short_name": "E&A 2026–27",
+	"description": "I² – Ideas to Impact, at PRMIT&R Badnera-Amravati",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#0a0a0f",
+	"theme_color": "#e94560",
+	"orientation": "portrait-primary",
+	"icons": [
+		{
+			"src": "/favicon.ico",
+			"sizes": "any",
+			"type": "image/x-icon"
+		}
+	]
+}

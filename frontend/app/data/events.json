@@ -1,0 +1,575 @@
+[
+  {
+    "name": "TECHNO DOX (Paper Presentation)",
+    "slug": "techno-dox",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857559/website-assets/event-posters/event-techno-dox--webp.webp",
+    "category": "technical",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Constructo",
+    "slug": "constructo",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857552/website-assets/event-posters/event-constructo--webp.webp",
+    "category": "technical",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Coding-Decoding",
+    "slug": "coding-decoding",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857552/website-assets/event-posters/event-coding-decoding--webp.webp",
+    "poster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857548/website-assets/event-posters/coding-decoding--jpeg.jpg",
+    "category": "technical",
+    "description": "A three-round coding challenge with an MCQ test, easy coding MCQs, and moderate coding challenges.",
+    "shortDescription": "Three rounds: MCQ test, easy coding MCQs, and moderate coding challenges.",
+    "venue": "Data Structures Lab, 3rd Floor, CSE Department",
+    "date": "2026-12-22T11:30:00+05:30",
+    "startTime": "11:30 AM onwards",
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [
+      {
+        "position": "1st",
+        "amount": 4000
+      },
+      {
+        "position": "2nd",
+        "amount": 2000
+      }
+    ],
+    "totalPrizePool": 6000,
+    "rules": [],
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "name": "MCQ Test"
+      },
+      {
+        "roundNumber": 2,
+        "name": "Easy Coding MCQ"
+      },
+      {
+        "roundNumber": 3,
+        "name": "Moderate Coding Challenges"
+      }
+    ],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [
+      {
+        "name": "Sarthak Pundlik",
+        "contactNumber": "9420237504"
+      },
+      {
+        "name": "Harshal Gunjarkar",
+        "contactNumber": "9579072836"
+      }
+    ],
+    "status": "confirmed",
+    "detailsComingSoon": [
+      "Registration fee",
+      "Team size"
+    ]
+  },
+  {
+    "name": "LAN Gaming",
+    "slug": "lan-gaming",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857555/website-assets/event-posters/event-lan-gaming--webp.webp",
+    "category": "gaming",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Box Cricket",
+    "slug": "box-cricket",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857549/website-assets/event-posters/event-box-cricket--webp.webp",
+    "category": "sports",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Snake & Ladder",
+    "slug": "snake-and-ladder",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857558/website-assets/event-posters/event-snake-and-ladder--webp.webp",
+    "poster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857562/website-assets/event-posters/snake-and-ladder--jpeg.jpg",
+    "category": "fun",
+    "description": "A team game competition. Certificates are provided to all participants.",
+    "shortDescription": "Team competition with certificates for all participants.",
+    "venue": "Near IoT Department",
+    "date": "2026-12-22T10:00:00+05:30",
+    "startTime": "10:00 AM onwards",
+    "endTime": null,
+    "teamSize": {
+      "min": 2,
+      "max": 2,
+      "isIndividual": false
+    },
+    "entryFee": {
+      "individual": 0,
+      "team": 100
+    },
+    "prizes": [
+      {
+        "position": "1st",
+        "amount": 3000
+      },
+      {
+        "position": "2nd",
+        "amount": 2000
+      }
+    ],
+    "totalPrizePool": 5000,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [
+      {
+        "name": "Harshal Surse",
+        "contactNumber": "8669702525"
+      },
+      {
+        "name": "Bhumika Chavhan",
+        "contactNumber": "7385034182"
+      }
+    ],
+    "status": "confirmed",
+    "detailsComingSoon": [
+      "Detailed rules",
+      "Competition format"
+    ]
+  },
+  {
+    "name": "Quiz-A-Thon",
+    "slug": "quiz-a-thon",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857556/website-assets/event-posters/event-quiz-a-thon--webp.webp",
+    "poster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857561/website-assets/event-posters/quiz-a-thon--jpeg.jpg",
+    "category": "quiz",
+    "description": "The Ultimate Quiz Battle: a multi-round quiz across diverse domains, ending with a final showdown.",
+    "shortDescription": "The Ultimate Quiz Battle — think, answer, and win.",
+    "venue": null,
+    "date": "2026-12-22T11:30:00+05:30",
+    "startTime": "11:30 AM",
+    "endTime": null,
+    "teamSize": {
+      "min": 1,
+      "max": 2,
+      "isIndividual": false
+    },
+    "entryFee": {
+      "individual": 0,
+      "team": 100
+    },
+    "prizes": [
+      {
+        "position": "1st",
+        "amount": 5000
+      },
+      {
+        "position": "2nd",
+        "amount": 3000
+      }
+    ],
+    "totalPrizePool": 8000,
+    "rules": [],
+    "rounds": [
+      {
+        "roundNumber": 1,
+        "name": "Multi-round quiz",
+        "description": "Questions from diverse domains."
+      },
+      {
+        "roundNumber": 2,
+        "name": "Final showdown"
+      }
+    ],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [
+      {
+        "name": "Atharv Gurusthale",
+        "contactNumber": "9699279503"
+      },
+      {
+        "name": "Siddhi Warkhedkar",
+        "contactNumber": "8446275316"
+      }
+    ],
+    "status": "confirmed",
+    "detailsComingSoon": [
+      "Venue"
+    ]
+  },
+  {
+    "name": "TESORA (Treasure Hunt)",
+    "slug": "tesora-treasure-hunt",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857560/website-assets/event-posters/event-tesora-treasure-hunt--webp.webp",
+    "category": "fun",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Project Competition",
+    "slug": "project-competition",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857555/website-assets/event-posters/event-project-competition--webp.webp",
+    "poster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857561/website-assets/event-posters/project-competition--jpeg.jpg",
+    "category": "technical",
+    "description": "A technical project competition at Esperanza 2026–27. The event theme is I² Square.",
+    "shortDescription": "Technical project competition · I² Square theme.",
+    "venue": null,
+    "date": "2026-12-22T10:00:00+05:30",
+    "startTime": "10:00 AM onwards",
+    "endTime": null,
+    "teamSize": {
+      "min": 4,
+      "max": 4,
+      "isIndividual": false
+    },
+    "entryFee": {
+      "individual": 0,
+      "team": 150
+    },
+    "prizes": [
+      {
+        "position": "1st",
+        "amount": 5000
+      },
+      {
+        "position": "2nd",
+        "amount": 3000
+      },
+      {
+        "position": "3rd",
+        "amount": 2000
+      }
+    ],
+    "totalPrizePool": 10000,
+    "rules": [
+      "The registration fee covers a group of 4; an additional ₹50 applies for each member beyond 4.",
+      "The project must be executable.",
+      "A student may not participate in more than one team.",
+      "A college ID card is mandatory for every student.",
+      "Each group must bring all required accessories.",
+      "Only an electric power supply will be provided by the organizers."
+    ],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "confirmed",
+    "detailsComingSoon": [
+      "Student contact details"
+    ]
+  },
+  {
+    "name": "Junior Scientist Contest",
+    "slug": "junior-scientist",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857554/website-assets/event-posters/event-junior-scientist--webp.webp",
+    "poster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857560/website-assets/event-posters/junior-scientist--jpeg.jpg",
+    "category": "science",
+    "description": "Showcase ideas, experiments, and innovations. Think like Einstein, discover like Newton, and innovate like you.",
+    "shortDescription": "For students in Grades V–IX. Registration is ₹100 per member.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": {
+      "min": 1,
+      "max": 3,
+      "isIndividual": false
+    },
+    "entryFee": {
+      "individual": 100,
+      "team": 0
+    },
+    "prizes": [
+      {
+        "position": "1st",
+        "description": "Laptop"
+      },
+      {
+        "position": "2nd",
+        "description": "Tablet"
+      },
+      {
+        "position": "3rd",
+        "description": "Other accessories"
+      }
+    ],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "confirmed",
+    "eligibility": "Students from Grade V to Grade IX",
+    "highlights": [
+      "Certificate for every participant",
+      "Goodies for every participant"
+    ],
+    "detailsComingSoon": [
+      "Date",
+      "Time",
+      "Venue",
+      "Contact"
+    ]
+  },
+  {
+    "name": "Brainomy: Think & Play",
+    "slug": "brainomy-think-play",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857550/website-assets/event-posters/event-brainomy-think-play--webp.webp",
+    "category": "management",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Code Jig Saw",
+    "slug": "code-jig-saw",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857551/website-assets/event-posters/event-code-jig-saw--webp.webp",
+    "category": "technical",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Debate",
+    "slug": "debate",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857553/website-assets/event-posters/event-debate--webp.webp",
+    "category": "literary",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Social Media",
+    "slug": "social-media",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857558/website-assets/event-posters/event-social-media--webp.webp",
+    "category": "creative",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "status": "coming-soon",
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "venue": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "Robo Race & Robo Soccer",
+    "slug": "robo-race",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857557/website-assets/event-posters/event-robo-race-soccer--webp.webp",
+    "category": "robotics",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  },
+  {
+    "name": "AWS Vibe Code",
+    "slug": "aws-vibe-code",
+    "cardPoster": "https://res.cloudinary.com/drw18zgvr/image/upload/v1796857549/website-assets/event-posters/event-aws-vibe-code--webp.webp",
+    "category": "hackathon",
+    "description": "Event details, schedule, and registration information will be announced soon.",
+    "shortDescription": "Event details coming soon.",
+    "venue": null,
+    "date": null,
+    "startTime": null,
+    "endTime": null,
+    "teamSize": null,
+    "entryFee": null,
+    "prizes": [],
+    "totalPrizePool": 0,
+    "rules": [],
+    "rounds": [],
+    "tracks": [],
+    "tags": [],
+    "registrationDeadline": null,
+    "facultyCoordinators": [],
+    "studentCoordinators": [],
+    "status": "coming-soon",
+    "highlights": [],
+    "detailsComingSoon": []
+  }
+]

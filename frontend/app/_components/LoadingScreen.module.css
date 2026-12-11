@@ -1,0 +1,291 @@
+.overlay {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  overflow: hidden;
+  background: #001307;
+  color: #e6ffe7;
+  isolation: isolate;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #001307;
+}
+
+.responsivePicture {
+  display: contents;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+}
+
+.villain {
+  position: absolute;
+  z-index: 2;
+  right: clamp(0.5rem, 4vw, 4rem);
+  bottom: -3vh;
+  width: clamp(220px, 38vw, 460px);
+  max-width: 76vw;
+  height: auto;
+  opacity: 0;
+  transform: scale(0.82);
+  transform-origin: 68% 100%;
+}
+
+.villainImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.shield {
+  --hit-distance: 67vw;
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 0;
+  width: clamp(88px, 19vw, 220px);
+  height: auto;
+  opacity: 0;
+  transform: translate3d(-140%, -50%, 0) rotate(-240deg);
+}
+
+.impact {
+  --impact-x: 76%;
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  left: var(--impact-x);
+  width: clamp(180px, 30vw, 420px);
+  height: auto;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.2);
+}
+
+.flash {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  background: radial-gradient(circle at 76% 50%, rgba(255, 255, 232, 0.9), rgba(255, 207, 48, 0.25) 24%, transparent 64%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.particles {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  pointer-events: none;
+}
+
+.particles span {
+  --particle-x: 0px;
+  --particle-y: 0px;
+  position: absolute;
+  top: 50%;
+  left: 76%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #78ff62;
+  box-shadow: 0 0 14px 4px rgba(97, 255, 74, 0.64);
+  opacity: 0;
+}
+
+.particleOne { --particle-x: -46px; --particle-y: -68px; }
+.particleTwo { --particle-x: 54px; --particle-y: -52px; width: 6px !important; height: 6px !important; }
+.particleThree { --particle-x: 72px; --particle-y: 30px; }
+.particleFour { --particle-x: -66px; --particle-y: 48px; width: 5px !important; height: 5px !important; }
+.particleFive { --particle-x: 16px; --particle-y: 76px; }
+.particleSix { --particle-x: -18px; --particle-y: -20px; width: 5px !important; height: 5px !important; }
+
+.loadingLabel {
+  position: absolute;
+  z-index: 6;
+  right: 0;
+  bottom: clamp(1.2rem, 4vh, 2.4rem);
+  left: 0;
+  margin: 0;
+  color: #e6ffe7;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.7rem, 1.3vw, 0.9rem);
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-align: center;
+}
+
+.loadingDots {
+  display: inline-block;
+  width: 1.5em;
+  overflow: hidden;
+  animation: dots 0.9s steps(4, end) infinite;
+  vertical-align: bottom;
+}
+
+.playing {
+  animation: reveal 0.2s ease-in 1.8s forwards;
+}
+
+.playing .scene {
+  animation: screenShake 0.16s ease-out 0.6s both;
+}
+
+.playing .backdrop {
+  animation: backgroundIn 0.28s ease-out both;
+}
+
+.playing .villain {
+  animation:
+    villainIn 0.32s cubic-bezier(0.18, 0.78, 0.25, 1) 0.05s both,
+    villainOut 0.24s cubic-bezier(0.5, 0, 0.85, 0.35) 0.82s forwards;
+}
+
+.playing .villainImage {
+  animation: villainJolt 0.18s ease-out 0.61s both;
+}
+
+.playing .shield {
+  animation: shieldFlight 0.64s cubic-bezier(0.2, 0.72, 0.28, 1) 0.12s forwards;
+}
+
+.playing .impact {
+  animation: impactPop 0.24s cubic-bezier(0.18, 0.85, 0.3, 1) 0.77s both;
+}
+
+.playing .flash {
+  animation: impactFlash 0.12s ease-out 0.77s both;
+}
+
+.playing .particles span {
+  animation: particleBurst 0.35s ease-out 0.8s both;
+}
+
+@keyframes backgroundIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes villainIn {
+  from { opacity: 0; transform: scale(0.72); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes villainJolt {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  28% { transform: translateX(7px) rotate(1deg); }
+  56% { transform: translateX(-5px) rotate(-0.7deg); }
+  78% { transform: translateX(2px) rotate(0.3deg); }
+}
+
+@keyframes villainOut {
+  to { opacity: 0; transform: scale(0.55) translateY(8%); }
+}
+
+@keyframes shieldFlight {
+  0% { opacity: 0; transform: translate3d(-140%, -50%, 0) rotate(-240deg) scale(0.78); }
+  10% { opacity: 1; }
+  76% { transform: translate3d(var(--hit-distance), -50%, 0) rotate(500deg) scale(1); }
+  88% { transform: translate3d(calc(var(--hit-distance) + 2vw), -50%, 0) rotate(560deg) scale(1.05); }
+  100% { opacity: 1; transform: translate3d(var(--hit-distance), -50%, 0) rotate(630deg) scale(0.96); }
+}
+
+@keyframes impactPop {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.18); }
+  22% { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.3); }
+}
+
+@keyframes impactFlash {
+  0% { opacity: 0; }
+  18% { opacity: 0.92; }
+  100% { opacity: 0; }
+}
+
+@keyframes screenShake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-7px, 3px); }
+  42% { transform: translate(6px, -3px); }
+  64% { transform: translate(-4px, 2px); }
+  82% { transform: translate(2px, -1px); }
+}
+
+@keyframes particleBurst {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.3); }
+  12% { opacity: 1; }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--particle-x)), calc(-50% + var(--particle-y))) scale(0.15);
+  }
+}
+
+@keyframes dots {
+  to { width: 0; }
+}
+
+@keyframes reveal {
+  to { opacity: 0; transform: scale(1.045); filter: blur(12px); visibility: hidden; }
+}
+
+@media (max-width: 640px) {
+  .villain {
+    right: -5vw;
+    bottom: -1vh;
+    width: 73vw;
+    max-width: 80vw;
+  }
+
+  .shield {
+    --hit-distance: 52vw;
+    width: clamp(84px, 24vw, 150px);
+  }
+
+  .impact {
+    --impact-x: 67%;
+    width: min(48vw, 240px);
+  }
+
+  .particles span { left: 67%; }
+
+  .flash {
+    background: radial-gradient(circle at 67% 50%, rgba(255, 255, 232, 0.9), rgba(255, 207, 48, 0.25) 25%, transparent 68%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadingDots { animation: none; }
+
+  .playing {
+    animation: simpleReveal 0.18s ease-out forwards;
+  }
+
+  .playing .scene,
+  .playing .backdrop,
+  .playing .villain,
+  .playing .villainImage,
+  .playing .shield,
+  .playing .impact,
+  .playing .flash,
+  .playing .particles span {
+    animation: none;
+  }
+
+  .backdrop { opacity: 1; }
+  .villain { opacity: 1; transform: none; }
+  .shield,
+  .impact,
+  .flash,
+  .particles { display: none; }
+}
+
+@keyframes simpleReveal {
+  to { opacity: 0; visibility: hidden; }
+}

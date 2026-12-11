@@ -1,0 +1,12 @@
+{
+  "name": "esperanza-2k26",
+  "version": "1.0.0",
+  "description": "Static Next.js frontend for Esperanza & Aashayein 2026-27: I² – Ideas to Impact",
+  "scripts": {
+    "install:all": "cd frontend && npm ci",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "lint": "cd frontend && npm run lint",
+    "check:deploy": "cd frontend && npm run lint && npm run build"
+  }
+}
