@@ -7,7 +7,7 @@ export const SITE_DESCRIPTION =
 export const SITE_LOGO_URL =
   'https://res.cloudinary.com/drw18zgvr/image/upload/v1796857421/website-assets/logo-webp.webp';
 export const SOCIAL_IMAGE_URL =
-  'https://res.cloudinary.com/drw18zgvr/image/upload/f_jpg,q_auto,w_1200,h_630,c_fill/v1796857484/website-assets/doom-hero--webp.webp';
+  'https://res.cloudinary.com/drw18zgvr/image/upload/f_jpg,q_auto,w_1200,h_630,c_pad,b_rgb:050808/v1796857421/website-assets/logo-webp.webp';
 
 function socialImageUrl(image) {
   const uploadPath = '/image/upload/';
